@@ -1,65 +1,60 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/BHHLabs/BHHLabs/blob/main/assets/bhh-labs-cinematic.png">
+    <img src="assets/bhh-labs-cinematic.png" alt="BHH Labs — Born in Vietnam. Built for the World. Vietnam, Hoàng Sa and Trường Sa illuminated above Earth." width="100%">
+  </a>
+</p>
 
-<img src="assets/banner.svg" alt="BHH Labs — Born in Vietnam. Built for the World." width="100%">
+<p align="center">
+  <strong>AI agents · Developer tools · Practical automation</strong>
+</p>
 
-# Welcome to BHH Labs 👋
+<p align="center">
+  <a href="https://github.com/BHHLabs/bhh-skills">Explore the project</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/BHHLabs/bhh-skills#english--quick-start">Get started</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/BHHLabs/bhh-skills/issues">Share an idea</a>
+</p>
 
-**Independent open-source builder from Vietnam 🇻🇳**
+---
 
-AI agents · Developer tools · Practical automation
+## Built with purpose
 
-[![Open Source](https://img.shields.io/badge/Open%20Source-BHH%20Labs-22d3ee?style=for-the-badge)](https://github.com/BHHLabs?tab=repositories)
-[![GitHub](https://img.shields.io/badge/GitHub-BHHLabs-181717?style=for-the-badge&logo=github)](https://github.com/BHHLabs)
-[![Vietnam](https://img.shields.io/badge/Made%20in-Vietnam-da251d?style=for-the-badge)](https://github.com/BHHLabs)
+I'm **Hùng**, an independent builder from Vietnam and the person behind **BHH Labs**.
 
-</div>
+I build practical tools for working with AI, with open source, clear documentation and reproducible checks. The work starts small: solve a useful problem, test it, and improve it in public.
 
-## 👨‍💻 About
-
-I'm Hùng, building BHH Labs as an independent open-source initiative from Vietnam. My goal is to make useful AI tools accessible to developers worldwide through practical software, clear documentation and reproducible testing.
-
-## 🚀 Featured project
+## In the lab
 
 ### [BHH Open Skills](https://github.com/BHHLabs/bhh-skills)
 
-Reusable AI agent skills and developer utilities.
+Reusable skills and developer utilities for AI-assisted work.
 
-[![Skill Doctor CI](https://github.com/BHHLabs/bhh-skills/actions/workflows/skill-doctor.yml/badge.svg)](https://github.com/BHHLabs/bhh-skills/actions/workflows/skill-doctor.yml)
+**BHH Skill Doctor · v0.1.0**
 
-- **BHH Skill Doctor:** read-only static inspection of skill metadata, references and potential security risks.
-- **Cross-platform testing:** Python on Windows, Linux and macOS. [Verified CI run](https://github.com/BHHLabs/bhh-skills/actions/runs/48960646884).
-- **Documentation:** English and Vietnamese, with agent integration guides. Native agent execution remains unverified.
+Review a skill before adding it to your workflow. The local Python scanner checks skill metadata, missing Markdown references and potential risks without executing the target skill.
 
-[Get started](https://github.com/BHHLabs/bhh-skills#english--quick-start) · [Source code](https://github.com/BHHLabs/bhh-skills/tree/main/skills/bhh-skill-doctor) · [Report an issue](https://github.com/BHHLabs/bhh-skills/issues)
-
-## ⚙️ Technology focus
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-6366f1?style=for-the-badge)
-
-## 🔬 Development principles
-
-| Principle | Commitment |
+| Capability | Available today |
 | --- | --- |
-| Real functionality | Build working tools rather than mock features. |
-| Reproducible tests | Publish verifiable evidence and disclose limitations. |
-| Privacy | Keep private projects and credentials out of public code. |
-| Accessibility | Support multiple platforms and languages where practical. |
+| Local inspection | Python 3.10+ · structured JSON findings · no AI API key required |
+| Reproducible checks | Windows, Linux and macOS · Python 3.10 and 3.12 |
+| Documentation | English and Tiếng Việt |
+| Open collaboration | MIT-licensed source and public issue tracking |
 
-## 🌐 Activity & community
+[Read the guide →](https://github.com/BHHLabs/bhh-skills#english--quick-start) &nbsp; [View source →](https://github.com/BHHLabs/bhh-skills/tree/main/skills/bhh-skill-doctor) &nbsp; [See verified CI →](https://github.com/BHHLabs/bhh-skills/actions/runs/48960646884)
 
-[Repositories](https://github.com/BHHLabs?tab=repositories) · [Stars](https://github.com/BHHLabs?tab=stars) · [Project CI](https://github.com/BHHLabs/bhh-skills/actions)
+<sub>Static checks are heuristic. Native execution inside the documented AI agents has not yet been verified.</sub>
 
-GitHub's native contribution calendar on the profile reflects actual account activity.
+## Từ Việt Nam, cùng xây dựng
 
-## 🇻🇳 Tiếng Việt
+Mình là **Hùng**, đang phát triển **BHH Labs** từ những công cụ nhỏ có thể sử dụng và kiểm thử thực tế. Mục tiêu là giúp việc ứng dụng AI dễ tiếp cận hơn qua mã nguồn mở và tài liệu rõ ràng.
 
-BHH Labs là sáng kiến mã nguồn mở độc lập từ Việt Nam, hướng đến các công cụ AI hữu ích, dễ tiếp cận và có thể kiểm thử thực tế. Dự án công khai đầu tiên là BHH Open Skills. Mọi đóng góp, đề xuất và báo cáo lỗi đều được hoan nghênh qua GitHub Issues.
+Bạn có thể bắt đầu với **BHH Skill Doctor**, thử công cụ, cải thiện hướng dẫn hoặc [góp ý cho dự án](https://github.com/BHHLabs/bhh-skills/issues).
 
-<div align="center">
+[Hướng dẫn tiếng Việt →](https://github.com/BHHLabs/bhh-skills#tiếng-việt--hướng-dẫn-sử-dụng) &nbsp; [Khám phá mã nguồn →](https://github.com/BHHLabs?tab=repositories)
 
-**Born in Vietnam. Built for the World. 🇻🇳**
+---
 
-</div>
+<p align="center">
+  <strong>Born in Vietnam. Built for the World.</strong>
+</p>
