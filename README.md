@@ -45,6 +45,12 @@ Review a skill before adding it to your workflow. The local Python scanner check
 
 <sub>Static checks are heuristic. Native execution inside the documented AI agents has not yet been verified.</sub>
 
+### [BHH Web Deploy Guide](https://github.com/BHHLabs/bhh-web-deploy-guide)
+
+Vietnamese-first guide to GitHub Pages, Cloudflare Workers, custom domains, D1 and safe admin deployment. Includes a static website example, a Worker API and 12 local SQLite-backed tests. Free to read; no secret or personal account data is included.
+
+[Đọc hướng dẫn tiếng Việt →](https://github.com/BHHLabs/bhh-web-deploy-guide)
+
 ## Từ Việt Nam, cùng xây dựng
 
 Mình là **Hùng**, đang phát triển **BHH Labs** từ những công cụ nhỏ có thể sử dụng và kiểm thử thực tế. Mục tiêu là giúp việc ứng dụng AI dễ tiếp cận hơn qua mã nguồn mở và tài liệu rõ ràng.
