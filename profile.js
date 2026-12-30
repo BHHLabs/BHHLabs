@@ -16,7 +16,7 @@ const y=document.getElementById("year");if(y)y.textContent=new Date().getFullYea
 
 
 const audio=document.getElementById("bhh-audio"),musicBtn=document.querySelector(".music-btn"),panel=document.getElementById("music-panel"),play=document.getElementById("music-play"),volume=document.getElementById("music-volume"),status=document.getElementById("music-status"),close=document.querySelector(".music-close"),select=document.getElementById("track-select"),title=document.getElementById("track-title"),time=document.getElementById("track-time"),seek=document.getElementById("music-seek"),modeBtn=document.getElementById("music-mode");
-const tracks=[{title:"Bình yên",file:"assets/bhh-ambient.mp3"},{title:"Đêm trên mạng",file:"assets/dem-tren-mang.mp3"},{title:"Mây qua phố",file:"assets/may-qua-pho.mp3"},{title:"Tín hiệu xanh",file:"assets/tin-hieu-xanh.mp3"}];
+const tracks=[{title:"Bình yên",file:"/assets/bhh-ambient.mp3"},{title:"Đêm trên mạng",file:"/assets/dem-tren-mang.mp3"},{title:"Mây qua phố",file:"/assets/may-qua-pho.mp3"},{title:"Tín hiệu xanh",file:"/assets/tin-hieu-xanh.mp3"}];
 let selected=0,mode="all",pendingPosition=0,intended=false;
 const fmt=n=>Number.isFinite(n)?String(Math.floor(n/60)).padStart(2,"0")+":"+String(Math.floor(n%60)).padStart(2,"0"):"00:00";
 function showTime(){if(time)time.textContent=fmt(audio.currentTime)+" / "+fmt(audio.duration);if(seek){seek.value=Number.isFinite(audio.duration)&&audio.duration>0?String(audio.currentTime/audio.duration*100):"0";seek.disabled=!Number.isFinite(audio.duration)}}
