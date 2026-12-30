@@ -18,3 +18,13 @@
 
 /* Balanced four-category and three-featured layouts. */
 @media(min-width:761px){.category-grid:has(>.category-card:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid:has(>.quick-card:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Compact classic web music player; real HTML5 playback. */
+.retro-panel{width:min(350px,calc(100% - 28px));background:var(--surface);border-color:#537c72;}
+.retro-panel .music-head strong{font:800 12px ui-monospace,monospace;letter-spacing:.13em;color:var(--accent2)}
+.retro-screen{margin:12px 0;padding:11px;background:#16352b;border:1px solid #335a46;border-radius:7px;color:#adcfa9;display:flex;gap:11px;align-items:center;min-height:64px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;box-shadow:inset 0 2px 7px #0005}
+.retro-track{flex:1;min-width:0}.retro-track strong{display:block;font-size:14px;line-height:1.3;color:#ddfad8;overflow-wrap:anywhere}.retro-track small{display:block;font-size:12px;margin-top:6px;font-variant-numeric:tabular-nums}
+.retro-eq{height:40px;width:56px;display:flex;align-items:end;gap:3px;flex:none}.retro-eq i{width:5px;height:8px;background:#80e5a2;border-radius:1px;transform-origin:bottom}.retro-eq i:nth-child(2n){height:26px}.retro-eq i:nth-child(3n){height:15px}.retro-panel.playing .retro-eq i{animation:eq .8s infinite alternate ease-in-out}.retro-panel.playing .retro-eq i:nth-child(2n){animation-duration:.49s}.retro-panel.playing .retro-eq i:nth-child(3n){animation-duration:.65s}@keyframes eq{to{transform:scaleY(.3)}}
+.track-select-label,.seek-label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:var(--muted);margin:8px 0}.track-select-label select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);min-height:44px;border:1px solid var(--line);border-radius:7px;padding:7px 9px;width:100%}
+.seek-label input{width:100%;accent-color:var(--accent);min-height:25px;margin:0}.retro-controls{display:grid;grid-template-columns:44px 1fr 44px 44px;gap:7px;margin:10px 0}.retro-controls button:not(.btn){min-height:44px;min-width:44px;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:var(--ink);font-size:17px;font-weight:700}.retro-panel .volume{margin-top:10px}.retro-panel #music-status{font-size:11px;line-height:1.4;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.retro-eq i{animation:none!important}}
