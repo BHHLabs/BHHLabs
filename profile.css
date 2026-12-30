@@ -28,3 +28,11 @@
 .track-select-label,.seek-label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:var(--muted);margin:8px 0}.track-select-label select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);min-height:44px;border:1px solid var(--line);border-radius:7px;padding:7px 9px;width:100%}
 .seek-label input{width:100%;accent-color:var(--accent);min-height:25px;margin:0}.retro-controls{display:grid;grid-template-columns:44px 1fr 44px 44px;gap:7px;margin:10px 0}.retro-controls button:not(.btn){min-height:44px;min-width:44px;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:var(--ink);font-size:17px;font-weight:700}.retro-panel .volume{margin-top:10px}.retro-panel #music-status{font-size:11px;line-height:1.4;margin-top:8px}
 @media(prefers-reduced-motion:reduce){.retro-eq i{animation:none!important}}
+
+/* Make the entire resource card a native link hit area. Secondary links remain separate. */
+.resource-card.resource-live{position:relative;cursor:pointer;transition:border-color .18s,box-shadow .18s,transform .18s}
+.resource-card.resource-live:hover,.resource-card.resource-live:focus-within{border-color:var(--accent2);transform:translateY(-2px)}
+.resource-live .resource-actions>a:first-of-type::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.resource-live .resource-actions>a:first-of-type:focus-visible::after{outline:3px solid var(--accent2);outline-offset:3px;border-radius:13px}
+.resource-live .resource-actions>a:not(:first-of-type){position:relative;z-index:2}
+@media(prefers-reduced-motion:reduce){.resource-card.resource-live{transition:none}.resource-card.resource-live:hover,.resource-card.resource-live:focus-within{transform:none}}
