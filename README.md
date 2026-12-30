@@ -49,7 +49,7 @@ Review a skill before adding it to your workflow. The local Python scanner check
 
 Vietnamese-first guide to GitHub Pages, Cloudflare Workers, custom domains, D1 and safe admin deployment. Includes a static website example, a Worker API and 12 local SQLite-backed tests. Free to read; no secret or personal account data is included.
 
-[Đọc hướng dẫn tiếng Việt →](https://github.com/BHHLabs/bhh-web-deploy-guide)
+[Đọc website hướng dẫn tiếng Việt →](https://bhhlabs.github.io/bhh-web-deploy-guide/) · [Kho tài liệu và mã nguồn →](https://github.com/BHHLabs/bhh-web-deploy-guide)
 
 ## Từ Việt Nam, cùng xây dựng
 
