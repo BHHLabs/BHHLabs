@@ -8,7 +8,7 @@
 <title>Đêm giao thừa 2027 · Thiệp năm mới</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
-<script defer src="codec-vendor.js"></script><script defer src="qr-vendor.js"></script><script defer src="letter-codec.js"></script><script defer src="app.js"></script>
+<script defer src="codec-vendor.js"></script><script defer src="qr-vendor.js"></script><script defer src="letter-codec.js"></script><script defer src="short-code.js?v=1"></script><script defer src="app.js?v=2"></script>
 </head>
 <body>
 <canvas id="fireworks" aria-hidden="true"></canvas><div id="coin-rain" aria-hidden="true"></div>
@@ -34,7 +34,7 @@
       <label for="preset">Lời chúc gợi ý</label><select id="preset"><option value="">Tự viết lời chúc</option><option value="family">Gia đình</option><option value="friend">Bạn bè</option><option value="love">Người thương</option><option value="general">Lời chúc chung</option></select>
       <label for="wish">Lời chúc của bạn</label><textarea id="wish" maxlength="500" rows="5" placeholder="Chúc bạn một năm mới bình an..." required></textarea>
       <span class="counter" id="counter">0/500</span>
-      <button type="submit" class="primary wide"><span>✧</span> Tạo thiệp năm mới</button>
+      <p class="privacy" style="margin-top:8px">Khi tạo link ngắn, lời chúc được lưu trên máy chủ BHH. Ai có link hoặc mã đều đọc được. Đừng ghi thông tin nhạy cảm.</p><button id="create-button" type="submit" class="primary wide"><span>✧</span> Tạo thiệp năm mới</button>
     </form>
   </div>
   <div class="preview panel">
@@ -49,10 +49,10 @@
   </div>
   <div id="share-panel" class="panel share-panel" hidden>
     <p class="mini">03 / GỬI ĐI</p><h2>Thiệp đã sẵn sàng!</h2><p class="muted">Sao chép nguyên link để người nhận mở đúng lời chúc.</p>
-    <input id="share-link" readonly aria-label="Link thiệp" type="url">
-    <div class="share-actions"><button id="copy" class="primary" type="button">Sao chép link</button><button id="share" class="outline" type="button">Chia sẻ</button><a id="preview-link" class="outline" target="_blank" rel="noopener">Mở thử thiệp</a></div>
+    <p id="short-code-label" class="status" hidden></p><input id="share-link" readonly aria-label="Link thiệp" type="url">
+    <div class="share-actions"><button id="copy" class="primary" type="button">Sao chép link</button><button id="copy-code" class="outline" type="button" hidden>Sao chép link + mã</button><button id="share" class="outline" type="button">Chia sẻ</button><a id="preview-link" class="outline" target="_blank" rel="noopener">Mở thử thiệp</a></div>
     <div class="qr-layout"><div class="qr-card"><canvas id="qr" width="480" height="480" aria-label="Mã QR mở thiệp"></canvas></div><div><p><b>Quét QR để mở thiệp</b></p><p class="muted">Lưu ảnh mã QR rồi gửi qua Zalo, Messenger hoặc in ra.</p><button id="download-qr" class="outline" type="button">Tải QR</button></div></div>
-    <p id="share-status" class="status" aria-live="polite"></p><p class="privacy">Nội dung nằm trong link, không lưu trên máy chủ. Chỉ gửi link cho người bạn muốn chia sẻ.</p>
+    <p id="share-status" class="status" aria-live="polite"></p><p class="privacy">Link ngắn lưu lời chúc trên máy chủ BHH; link nén dự phòng tự chứa lời chúc. Chỉ gửi link cho người bạn muốn chia sẻ.</p>
   </div>
 </section>
 <section id="receive" class="receive panel" hidden aria-labelledby="receive-title">
@@ -66,10 +66,10 @@
     <div class="paper recipient-paper"><div class="paper-top">HAPPY NEW YEAR</div><div class="paper-year">2027</div><div class="paper-line"></div>
       <p class="dear">Gửi <b id="receive-to"></b>,</p><p class="wish-preview" id="receive-wish"></p><p class="signature">Thương gửi,<br><b id="receive-from"></b></p><div class="paper-bottom">✦ &nbsp; CHÚC MỪNG NĂM MỚI &nbsp; ✦</div>
     </div>
-    <p class="muted">Chúc bạn một năm mới thật nhiều niềm vui!</p><button id="create-own" class="primary" type="button">Gửi thiệp của bạn</button>
+    <p class="muted">Chúc bạn một năm mới thật nhiều niềm vui!</p><div class="share-actions" style="justify-content:center"><button id="create-own" class="primary" type="button">Gửi thiệp của bạn</button><button id="shorten-existing" class="outline" type="button" hidden>Rút gọn link thiệp này</button></div><div id="existing-short" hidden><input id="existing-link" readonly aria-label="Link ngắn thiệp này"><button id="existing-copy" type="button" class="outline">Sao chép link ngắn</button><p id="existing-status" class="status" aria-live="polite"></p></div>
   </div>
 </section>
-<section id="invalid" class="panel invalid" hidden><h2>Thiệp chưa mở được</h2><p>Link có thể đã bị cắt mất phần lời chúc. Hãy xin người gửi sao chép lại toàn bộ liên kết, hoặc quét mã QR.</p><button id="invalid-home" class="primary" type="button">Tạo thiệp mới</button></section>
+<section id="loading" class="panel invalid" hidden><h2>Đang tìm lá thư…</h2><p>Chờ chút nhé, lời chúc sắp tới rồi.</p></section><section id="invalid" class="panel invalid" hidden><h2>Thiệp chưa mở được</h2><p>Mã thiệp có thể không tồn tại hoặc mạng đang lỗi. Hãy thử lại, hoặc xin người gửi gửi lại toàn bộ link/QR.</p><button id="retry-letter" type="button" class="outline">Thử mở lại</button> <button id="invalid-home" class="primary" type="button">Tạo thiệp mới</button></section>
 </main>
 <footer><span>Chúc mọi nhà bình an, vạn sự như ý.</span><span>Đêm giao thừa 2027 · BHH Labs</span></footer>
 </body></html>
